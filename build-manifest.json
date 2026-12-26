@@ -1,0 +1,408 @@
+{
+  "version": "62.0-multi-goal",
+  "index_size": 14913,
+  "index_sha256": "a1d3d5344d010100b998060a189668f307d6d433e7ab28743056103cb7f6c0c9",
+  "assets": {
+    "fonts/OFL.txt": {
+      "bytes": 4387,
+      "sha256": "58172e0c0fac2cda8a37b348164bb55e44b0e69051e557e92b1d3f6910141f7b"
+    },
+    "fonts/manrope-bold.ttf": {
+      "bytes": 97996,
+      "sha256": "42f1d9457585365aff770da0605923d5adceb8a390761c031a60ae076e93b0db"
+    },
+    "fonts/manrope-regular.ttf": {
+      "bytes": 98004,
+      "sha256": "b5e3105945aac85a820133ec66b516a4514e6fb242b31f2696b15adf43683d46"
+    },
+    "footer-detail.webp": {
+      "bytes": 19586,
+      "sha256": "ae65dff3d58b30e341fd018c32fabbd7618f9627444fd9cb0109d0d2c6140e4d"
+    },
+    "illustrated-students.gif": {
+      "bytes": 932297,
+      "sha256": "eb8a9cd411a129c514ada2937af91a259ca7b5beb8221361874a9d888b292a30"
+    },
+    "mistake-mark.webp": {
+      "bytes": 71396,
+      "sha256": "c4a501a47eabe91d0078afcceb0735efe056b6fb3e231a58fa5ae4f677115610"
+    },
+    "newspaper-reader.webp": {
+      "bytes": 91100,
+      "sha256": "4a58d91fe03c93800585630eefb218148b9dfa650e5c2cfd4ef11bb8a057d6bd"
+    },
+    "students-left.webp": {
+      "bytes": 20004,
+      "sha256": "e55689b26f2e2193dc343b89e1d1ddb3028447fb50391d9aa8a7fd5bad317654"
+    },
+    "students-right.webp": {
+      "bytes": 21878,
+      "sha256": "d008bd6e50826e845471fdd5dcb626297d80c884ec22b830973a38f51e583886"
+    },
+    "study.svg": {
+      "bytes": 1711,
+      "sha256": "109526d633ce9ea4f212eab576bb0f767f1b6c37b130d81c896b06c0546d1058"
+    }
+  },
+  "styles": [
+    {
+      "name": "analytics.css",
+      "bytes": 7790,
+      "sha256": "891b1c724b8030981c39dc3b1a7419e672074fc92d378730563134c33cdd9c01"
+    },
+    {
+      "name": "backlog-tracker.css",
+      "bytes": 1055,
+      "sha256": "7a706ba9d6340b80e36b9d8d6f7d23200a59e87ad78dbf6bc68b0ba633b9fef7"
+    },
+    {
+      "name": "base.css",
+      "bytes": 21758,
+      "sha256": "8f57f2ad7840912785e7ca004588578de3d9df7e0018122b35717280c6877467"
+    },
+    {
+      "name": "custom-topics.css",
+      "bytes": 764,
+      "sha256": "dab5cab688aab6b8d5e012205c61e94393cc3e3ed43433c61560c953f2333f1f"
+    },
+    {
+      "name": "daily-hours.css",
+      "bytes": 1866,
+      "sha256": "35e9d9bc8f94cb668dab540614045a22812dcfc52ad611695953d6773a364177"
+    },
+    {
+      "name": "daily-planner.css",
+      "bytes": 2171,
+      "sha256": "23cd2e0d4480dee61e71db27ce363f95c7ecd42718eb718b7bdf3d75d4c87369"
+    },
+    {
+      "name": "dashboard-execution.css",
+      "bytes": 2641,
+      "sha256": "f23ab2e1f9e8736ddd9653fc767563a4fd96bfec51cee6404cd1b999b6e145b6"
+    },
+    {
+      "name": "editorial.css",
+      "bytes": 11018,
+      "sha256": "c018a5a3b542d31f0a53fb2f6eb44c34a5f6237ccfaebc895513599bfb351204"
+    },
+    {
+      "name": "exam-goal.css",
+      "bytes": 5583,
+      "sha256": "0f8a3fbecc90b4eccff258b435535a95c5d9b757de4268d00060a928e193fa27"
+    },
+    {
+      "name": "execution.css",
+      "bytes": 1457,
+      "sha256": "3b108e8b3dffcb11a6d34b99aa23c8c6cc9bfb89bf9863c49a0300ec860973df"
+    },
+    {
+      "name": "mobile-web.css",
+      "bytes": 22541,
+      "sha256": "10f875916ec4d5614a78e0dd4866888bb73d32b35feb6e687d495cece1bf43c8"
+    },
+    {
+      "name": "preparation-tools.css",
+      "bytes": 2043,
+      "sha256": "e7d74a0cbcef4c3873f955b7b813608c330d76365a0b5776261b38e8c6e6f6d0"
+    },
+    {
+      "name": "quick-confidence.css",
+      "bytes": 1021,
+      "sha256": "f4e738248bb07002d4346fb3403a0e866eb91c720c88b4d5ed87e0f07a4daa30"
+    },
+    {
+      "name": "quiz-selection.css",
+      "bytes": 1972,
+      "sha256": "5b700767add5c5c70312e9328c1580da4f3d5ffd05e3bb606d9d962e078d77d2"
+    },
+    {
+      "name": "spaced-revision.css",
+      "bytes": 5874,
+      "sha256": "455cf7316207fce16b2c7e59c4b64601d2fc23b44e6cc589a068cbfc8e322f38"
+    },
+    {
+      "name": "study-tools.css",
+      "bytes": 1550,
+      "sha256": "dca8467379a8cac99e1006d0febf0ef28178240b3e43c29d290175e9312bda5c"
+    },
+    {
+      "name": "text-quiz.css",
+      "bytes": 393,
+      "sha256": "0dfed88bf1101ee11b26eafb917d7e97542863a2b440ca23e768573f820bf29c"
+    },
+    {
+      "name": "ui-and-landing.css",
+      "bytes": 11250,
+      "sha256": "00c7424c9e975bb1435f98b30e005e76e8e48643c87c3ad4bf73832a3d83ca38"
+    },
+    {
+      "name": "web-design.css",
+      "bytes": 1890,
+      "sha256": "bd77f93550686252d3db858e98c0e07e381128f01cf548d354c473aeb7290583"
+    },
+    {
+      "name": "workspace-navigation.css",
+      "bytes": 5305,
+      "sha256": "4726de60047d616ea9ac0b35b2bf69d5144ee684c8cf84c84a07573701cd7b83"
+    }
+  ],
+  "scripts": [
+    {
+      "name": "00-runtime-compat.js",
+      "bytes": 1235,
+      "sha256": "ad90672fbaaac081ea8e431f716c27bf94fdddd30e7e2b882cad2d7a5fb71970"
+    },
+    {
+      "name": "00-theme-bootstrap.js",
+      "bytes": 673,
+      "sha256": "f2ab7f98de6f6dd82242d453d5b3c9503387e6d0d857f958a3cea9612cc252ac"
+    },
+    {
+      "name": "01-apply-theme.js",
+      "bytes": 43,
+      "sha256": "d07c6d7952d0372969e9026f025d68e44746a7e5f151c8f83f6a7d4b66848d60"
+    },
+    {
+      "name": "02-app-core.js",
+      "bytes": 12274,
+      "sha256": "73070dc8d62bad417b1c62125fb8a52cb638b168b510d70eca65700134dba1ee"
+    },
+    {
+      "name": "03-exam-and-reports.js",
+      "bytes": 38257,
+      "sha256": "a2d1937c2e896dd4e286a6f2e55b2bad9185d3bc1961cb700227cc74232bc0ed"
+    },
+    {
+      "name": "04-performance-analytics.js",
+      "bytes": 8209,
+      "sha256": "b17dadc161b1eaf923824567e9d6f9b8118c6c19259bd86304979ef22f2ff695"
+    },
+    {
+      "name": "05-sidebar-icons.js",
+      "bytes": 2586,
+      "sha256": "2be3a6db82f62fd0aab9741f25aff19bb025f0e22394b573828f8e079e0efcf0"
+    },
+    {
+      "name": "06-study-and-mistakes.js",
+      "bytes": 5363,
+      "sha256": "3e2604c650307d6919d3c566127bfa02a91f80225a7898c0d63d118d876de9ba"
+    },
+    {
+      "name": "07-smart-practice.js",
+      "bytes": 7386,
+      "sha256": "37aa04eadb37acbdbc842f6a67cd0c03bef083aff8dab6fb935ea8320b760059"
+    },
+    {
+      "name": "08-cloud-bar.js",
+      "bytes": 78,
+      "sha256": "e049746910afcd16132828ec46ede2ab5b11aacea01131138b9dbb869e72f651"
+    },
+    {
+      "name": "09-landing-and-login.js",
+      "bytes": 1292,
+      "sha256": "35699ae64f50f4894e94cd2493668a4e80386b4e96e71cedc790cbc9f2e8a09c"
+    },
+    {
+      "name": "10-supabase-public-config.js",
+      "bytes": 293,
+      "sha256": "c3904346ec4614c7757b5a8888a4d86eaaa1d0f147e23ab544a40be123ade5ce"
+    },
+    {
+      "name": "11-supabase-data-sync.js",
+      "bytes": 18099,
+      "sha256": "1ceb57fd0357f0aa68437c8e05c886bf9877b426485f91a57d9fa0ded2b3aff3"
+    },
+    {
+      "name": "12-scanned-pdf-support.js",
+      "bytes": 1676,
+      "sha256": "2e55ce40c39d0a3dadd516af7a2e17d669b9d8fab9ebb08ac9363ae6e99eebe4"
+    },
+    {
+      "name": "13-pdf-extraction-parsers.js",
+      "bytes": 13135,
+      "sha256": "8b6361199befc9e140c2224ebb87cfd9646fa7e2a5f816008b1101b276360d3b"
+    },
+    {
+      "name": "14-source-document-viewer.js",
+      "bytes": 10807,
+      "sha256": "73d7bcc20e39b50483f21263f64031d52a9b01543244c5a3bfb87e0b14455bf7"
+    },
+    {
+      "name": "15-large-test-workflow.js",
+      "bytes": 9342,
+      "sha256": "ebb7f6789970bd2df6a63db1991176ce0047758279fb139001a7d1b041d3b916"
+    },
+    {
+      "name": "16-countdown-and-charts.js",
+      "bytes": 9866,
+      "sha256": "dd4f5fe0aeb00a3539f3797be37bc2f1ca10113f1b9877d1c1126b884775b8c5"
+    },
+    {
+      "name": "17-daily-quote-rotation.js",
+      "bytes": 16204,
+      "sha256": "3c0da50fedf000afacd597d369715703a49591fbf28f15e0bdbbb73a161841c3"
+    },
+    {
+      "name": "18-strategy-lab.js",
+      "bytes": 31697,
+      "sha256": "5971da8dff7e5133b97b68e49f9a4bb88fe75beefdb7769560c532644b3c963e"
+    },
+    {
+      "name": "19-data-management.js",
+      "bytes": 1710,
+      "sha256": "2731236c6578e6dc711df2d15b756845d58fbfa37f03dc10fc29f25f717eaece"
+    },
+    {
+      "name": "20-pnp-calendar.js",
+      "bytes": 16363,
+      "sha256": "3a3980993dc93c84deda90982aaab044e08ec19b9c89f83d4591bb7a93c10a69"
+    },
+    {
+      "name": "21-revision-engine.js",
+      "bytes": 7316,
+      "sha256": "06bd89037b1b359467c1f4e6ca70a5592266f40fbaaccd7410307d98fb70d3dd"
+    },
+    {
+      "name": "22-upsc-prompts.js",
+      "bytes": 4917,
+      "sha256": "fae219b4e69d2cf414cd5dc6218694670fc57c39d9c34a4f1cbd102e2239f36a"
+    },
+    {
+      "name": "23-spaced-revision.js",
+      "bytes": 25862,
+      "sha256": "08700ebeeb1e9f52b1f6948186f7ef4ed5ead8fd484b38c2dc2e646c4d9de278"
+    },
+    {
+      "name": "24-master-schedule.js",
+      "bytes": 11981,
+      "sha256": "d0ca5ca6959d8ce64a917eab7367288ee45d94c2665265b43f2d7ca36b647de3"
+    },
+    {
+      "name": "25-execution-dashboard.js",
+      "bytes": 16816,
+      "sha256": "938656505635c9fc21518947e838df911b0f9c0efd73cfead28d6025779c9571"
+    },
+    {
+      "name": "26-custom-topics.js",
+      "bytes": 4837,
+      "sha256": "0556801f6df2c6cadc17111788bc289a8c28c2fece0f3148d03d18b194cc893a"
+    },
+    {
+      "name": "27-daily-planner.js",
+      "bytes": 5797,
+      "sha256": "ac65d833adc000a6fac85865918fb9d4c64a8673edba68a75f0028c528431fd4"
+    },
+    {
+      "name": "28-study-tools.js",
+      "bytes": 10152,
+      "sha256": "42c5553f77d8864b2be336684a4b338821a37c7e9e81a8fe7913bdc1690b2491"
+    },
+    {
+      "name": "29-daily-hours.js",
+      "bytes": 5462,
+      "sha256": "2d818d531d4feea8b363ccd6f988ca71669d16cb9b98f652e38556f17210fe71"
+    },
+    {
+      "name": "30-backlog-tracker.js",
+      "bytes": 5799,
+      "sha256": "02539dc03c72e9d116fad5cd9cbc0459e081faa373d98ac3d6493942e78f8d34"
+    },
+    {
+      "name": "31-workspace-navigation.js",
+      "bytes": 7647,
+      "sha256": "2a2ded48bcbacb693650415adce936fadfd91821b0f2bbdef754317bb7bae513"
+    },
+    {
+      "name": "32-quick-confidence.js",
+      "bytes": 1711,
+      "sha256": "b183ac654c7a6d3ddcf4446f1142b7e9957fc449f060d45b91b58da8ef851e83"
+    },
+    {
+      "name": "33-dashboard-model.js",
+      "bytes": 5197,
+      "sha256": "2ffcdc7b832bf18b5edd82e13e6d024f45f0a68a807aadddebf1da2d35c7c458"
+    },
+    {
+      "name": "34-dashboard-execution.js",
+      "bytes": 14939,
+      "sha256": "273d3513ed3038b7715ebc85378e6ea4c393600ce9d683c30bb90c98a3fd6976"
+    },
+    {
+      "name": "35-preparation-model.js",
+      "bytes": 6697,
+      "sha256": "253e44a19d82f597198536ae9268d94d3a1eb87891e2c49c513ed9d4b8bbe2b6"
+    },
+    {
+      "name": "36-preparation-tools.js",
+      "bytes": 18252,
+      "sha256": "708deeeac3fd98cd43bc77773dbe2310643284f09ef583c3822342a9fb5ed1d7"
+    },
+    {
+      "name": "37-subject-trends.js",
+      "bytes": 2087,
+      "sha256": "0bcfd89ed3a2ab13138af8410b01c9d5c644d45079167c1c710de1d5c268e23b"
+    },
+    {
+      "name": "38-text-quiz-parser.js",
+      "bytes": 3993,
+      "sha256": "5527b70eb852be3a2405335f8395c1357b94c8df09b5b730cd527e8f9e0a1e89"
+    },
+    {
+      "name": "39-text-quiz-ui.js",
+      "bytes": 4067,
+      "sha256": "711583e89e23159a44c4536086ca5f05e14a2ce3f351f8f546f04d4c33351d16"
+    },
+    {
+      "name": "40-question-count.js",
+      "bytes": 2469,
+      "sha256": "8942b8f2342dc0e439e8178514fe66109c7c1a4aea65c3c1512ebdc99a10eb65"
+    },
+    {
+      "name": "41-first-question-recovery.js",
+      "bytes": 1058,
+      "sha256": "b8bbe2e14dc6b617e52dad77192b633cd18db7b719d4c46305f8c9c0f116cfa9"
+    },
+    {
+      "name": "42-mobile.js",
+      "bytes": 12163,
+      "sha256": "202e8fa218ad4b57ca765a40ff36504bbfb92a72af5f2fe83efc1e1d154a892f"
+    },
+    {
+      "name": "44-exam-goal-model.js",
+      "bytes": 6195,
+      "sha256": "b6754113dffabdf28f9b4fe0b362ea87c93e5eee068b0761b528322e024f2518"
+    },
+    {
+      "name": "45-exam-goal-ui.js",
+      "bytes": 14440,
+      "sha256": "9fcf13b5b5e6efe88a7fc13f47e8dbf22262e619afc670745623307fc30453bd"
+    }
+  ],
+  "vendor": [
+    {
+      "name": "PDF-LICENSE.txt",
+      "bytes": 10174,
+      "sha256": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594"
+    },
+    {
+      "name": "SUPABASE-LICENSE.txt",
+      "bytes": 1065,
+      "sha256": "334dd6820e2eaeab2064e7c59001b810566728a28a41a7c1dbf69bbee17d0936"
+    },
+    {
+      "name": "pdf.min.js",
+      "bytes": 352645,
+      "sha256": "27fc2a057a00f92a4334ad06e17dbd7259912954e9fb7f76400bcca5fd190a9c"
+    },
+    {
+      "name": "pdf.worker.min.js",
+      "bytes": 1375838,
+      "sha256": "1baa1844c89c80a5b2797c916e75ab29254be46d8e9cb53cb6364d7aad84be36"
+    },
+    {
+      "name": "supabase.js",
+      "bytes": 223499,
+      "sha256": "4ec3b7e87b1e41c3b11e62ff3a5a066bb8f35cc18a9f06ea97e03ed58952b782"
+    }
+  ]
+}

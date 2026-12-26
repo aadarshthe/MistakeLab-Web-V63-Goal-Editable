@@ -1,0 +1,59 @@
+PASS: All 46 JavaScript files parsed by Node
+PASS: 78 HTML paths, 8 CSS asset references, media assets, build identifier
+PASS: Script, stylesheet and vendor checksums
+PASS dashboard rendering, date details, individual review move and weekly summary
+✔ tests/dashboard-ui.test.cjs (324.312229ms)
+PASS dashboard calculations, confidence weighting, backlog dates, weekly counts, study target and individual rescheduling
+✔ tests/dashboard.test.cjs (267.435446ms)
+✔ fresh exam setup and legacy UPSC records retain existing date without migration (54.380931ms)
+✔ JEE/NEET/CAT profiles and calendar validation (4.205457ms)
+✔ custom exam countdown, cutoff and checkpoints follow editable date; no UPSC scheduled tests (9.8793ms)
+✔ WebView compatibility restores missing methods and preserves Blob attachments (2.682258ms)
+PASS master dates, 108 topics, subject milestones, daily budgets and independent rescheduling
+✔ tests/execution.test.cjs (302.519226ms)
+PASS first question recovery with numbered statements and repeated cover notice
+✔ tests/first-question-recovery.test.cjs (195.035892ms)
+PASS pasted key application resets verification and clears conflicting answers
+✔ tests/paste-answer-key.test.cjs (260.228429ms)
+PASS preparation tabs, CSAT entry, checkpoint recall and test diagnosis rendering
+✔ tests/preparation-ui.test.cjs (337.459649ms)
+PASS schedule CSV validation and audit, test diagnosis, monthly calculations
+✔ tests/preparation.test.cjs (358.807216ms)
+PASS count inference, manual override, uncertain-count handling and markdown text
+✔ tests/question-count.test.cjs (213.733217ms)
+✔ actual timed-question wrapper exposes only selected answer, including changes and clearing (5.597572ms)
+✔ actual practice and mistake quiz render selection, correct and incorrect feedback (1.935737ms)
+✔ actual confidence controller updates one pressed state and clears correctly (2.749237ms)
+✔ stylesheet contract excludes choices from global orange rule and loads light-only overrides after mobile styles (1.198859ms)
+PASS 108 unique topics and empty completion history
+PASS 21 December D1 rolls into January correctly
+PASS Invalid and post-exam dates rejected
+PASS Every day fits 600 minutes and has two different main subjects
+PASS Day 2 is optional and adds one checkpoint per topic
+PASS 78 remaining topics without catch-up
+PASS Consolidation is measured from last subject D30
+PASS Retry changes only one checkpoint
+PASS Deleting a topic clears its checks and retains unrelated checks
+PASS No checkpoint after configured exam date
+PASS Maximum two starts, separate subjects and FLT day reserved
+PASS Plan survives the app JSON backup representation
+12 checks passed
+✔ tests/revision.test.cjs (734.813086ms)
+PASS chart rendering, legend, accessible data and subject filtering
+✔ tests/subject-chart-ui.test.cjs (215.328271ms)
+PASS separate subject series, skipped denominator, missing data, filter colors, 15-attempt limit and custom labels
+✔ tests/subject-trends.test.cjs (215.971161ms)
+PASS text form creates review draft with selected metadata and CSAT marks
+✔ tests/text-quiz-ui.test.cjs (183.123586ms)
+PASS pasted combined/separate formats, answers, conflicts, missing questions and validation
+✔ tests/text-quiz.test.cjs (188.901953ms)
+✔ repository-subpath PDF imports and worker URLs (7.613186ms)
+✔ browser shell keeps desktop and mobile layouts and excludes native bridge (0.499727ms)
+ℹ tests 23
+ℹ suites 0
+ℹ pass 23
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1056.621451

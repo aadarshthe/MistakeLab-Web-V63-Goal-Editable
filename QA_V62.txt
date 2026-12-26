@@ -1,0 +1,8 @@
+V62 validation
+28 web JavaScript tests passed; static HTML links, asset checksums and syntax verification passed.
+Goal tests cover legacy UPSC data migration, switching JEE/NEET/CAT/UPSC, editing saved dates,
+resetting only the active goal, invalid nested workspace rejection, preserving archived PDFs and canonical cloud serialization.
+Android: 37 bundled JavaScript tests passed, 5 mocked sync tests passed, 2 Kotlin unit tests passed.
+Gradle build and lint passed (0 lint errors, 3 existing warnings).
+APK signature matched the supplied V61 APK; application ID unchanged, version code 64.
+Real browser rendering, physical-phone UI and authenticated production Supabase were not tested.

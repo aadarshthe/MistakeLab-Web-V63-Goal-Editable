@@ -1,0 +1,49 @@
+/* Distinct MistakeLab onboarding, shared between mobile and desktop. */
+#exam-goal-dialog{box-sizing:border-box;width:min(760px,calc(100% - 24px));max-height:calc(100dvh - 32px);padding:clamp(18px,4vw,30px);overflow:auto;border:1px solid #cbd7c5;border-radius:25px;background:#f5f7ef!important;color:#18241b!important;box-shadow:0 18px 70px #15291838;font-family:MistakeManrope,system-ui,sans-serif}
+#exam-goal-dialog::backdrop{background:#13221866;backdrop-filter:blur(4px)}
+#exam-goal-dialog form{display:grid;gap:14px}
+#exam-goal-dialog h2{font:700 clamp(24px,4vw,32px)/1.17 MistakeManrope,system-ui,sans-serif!important;margin:0;color:inherit!important}
+#exam-goal-dialog .eg-top{display:flex;justify-content:space-between;align-items:start;gap:8px}
+#exam-goal-dialog .eg-kicker{margin:0 0 8px;font-size:13px;font-weight:700;color:#386624}
+#exam-goal-dialog .eg-desc{font-size:14px;margin:0;color:#506052}
+#exam-goal-dialog label{color:inherit!important}
+#exam-goal-dialog input:not([type=radio]){background:white!important;color:#18241b!important;border:1px solid #9baa96!important;border-radius:10px;width:100%;min-height:44px}
+#eg-choices{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,209px),1fr));gap:8px}
+#exam-goal-dialog .eg-option{display:flex;flex-direction:row;align-items:center;gap:11px;min-height:68px;cursor:pointer;border:1px solid #d9e3d3;background:#fff;border-radius:15px;padding:12px;margin:0}
+#exam-goal-dialog .eg-option:has(input:checked){background:#e2ead9;border:2px solid #386624;padding:11px}
+#exam-goal-dialog .eg-option input{width:20px;height:20px;accent-color:#386624;flex:none;margin:0}
+#exam-goal-dialog .eg-option strong,#exam-goal-dialog .eg-option small{display:block}
+#exam-goal-dialog .eg-option small{color:#506052;font-size:12px;margin-top:4px}
+#exam-goal-dialog .eg-details:not([hidden]){display:grid;gap:12px}
+#exam-goal-dialog .eg-submit{min-height:48px;background:#386624!important;color:white!important;border-radius:14px}
+#eg-error{color:#a02922;margin:0;min-height:0}
+#exam-goal-dialog .eg-close{color:#386624!important;background:#e2ead9!important}
+body.dark #exam-goal-dialog{background:#111614!important;color:#f4f7f2!important;border-color:#49584d}
+body.dark #exam-goal-dialog .eg-option,body.dark #exam-goal-dialog input:not([type=radio]){background:#202922!important;color:#f4f7f2!important;border-color:#49584d!important}
+body.dark #exam-goal-dialog .eg-option:has(input:checked){background:#303e2c!important;border-color:#b5dc79!important}
+body.dark #exam-goal-dialog :is(.eg-desc,.eg-option small){color:#b2bdb3}
+body.dark #exam-goal-dialog .eg-kicker{color:#b5dc79}
+.eg-edit-date{font-size:13px!important;margin:6px 0;display:inline-flex;align-items:center;gap:5px}
+@media(max-width:550px){#exam-goal-dialog{max-height:calc(100dvh - 22px);padding:16px}#eg-choices{grid-template-columns:1fr 1fr}#exam-goal-dialog .eg-option{padding:9px;min-height:72px}#exam-goal-dialog .eg-option:has(input:checked){padding:8px}}
+
+.eg-sync{display:flex;align-items:center;gap:10px;justify-content:space-between;flex-wrap:wrap;margin-bottom:12px}.eg-sync small{flex:1}.eg-sync button{min-height:42px} #exam-goal-dialog .eg-details[hidden]{display:none!important}
+
+/* V62 goal management: accessible, compact saved-workspace selector. */
+#exam-goal-dialog .eg-saved{display:grid;gap:10px;margin:20px 0 10px}
+#exam-goal-dialog .eg-saved-row{display:flex;align-items:center;gap:8px;border:1px solid #d5dfce;border-radius:16px;padding:8px;background:#fff}
+#exam-goal-dialog .eg-saved-row.is-current{border-color:#487238;background:#e7eedf}
+#exam-goal-dialog .eg-switch{display:flex;align-items:center;text-align:left;flex:1;gap:12px;background:transparent!important;color:inherit!important;min-width:0;padding:8px!important;border:0!important;box-shadow:none!important}
+#exam-goal-dialog .eg-switch>span:nth-child(2){flex:1;min-width:0;overflow-wrap:anywhere}
+#exam-goal-dialog .eg-switch strong,#exam-goal-dialog .eg-switch small{display:block;color:inherit}
+#exam-goal-dialog .eg-switch small{font-size:12px;font-weight:500;line-height:1.35;opacity:.8;margin-top:4px}
+#exam-goal-dialog .eg-monogram{flex:none;display:grid;place-items:center;width:46px;height:46px;background:#d5e7cb;color:#284d1d;border-radius:13px;font-size:11px;font-weight:800}
+#exam-goal-dialog .eg-state{font-size:12px;font-weight:700;color:#386624;white-space:nowrap}
+#exam-goal-dialog .eg-edit{min-height:44px;margin:0;flex:none;color:#386624!important;background:#e2ead9!important}
+#eg-add{width:100%;margin-top:10px}
+.eg-side-switch{box-sizing:border-box;width:calc(100% - 20px);margin:4px 10px 12px;padding:10px 12px!important;text-align:left!important;min-height:42px;border:1px solid #b9cbb0!important;border-radius:12px!important;background:#e7eedf!important;color:#315223!important;font-size:13px!important;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+body.dark #exam-goal-dialog .eg-saved-row{background:#202922;border-color:#49584d}
+body.dark #exam-goal-dialog .eg-saved-row.is-current{background:#303e2c;border-color:#b5dc79}
+body.dark #exam-goal-dialog .eg-state{color:#b5dc79}
+body.dark #eg-error{color:#ffb5a9}
+body.dark .eg-side-switch{background:#27392d!important;color:#d9edc9!important;border-color:#536c55!important}
+@media(max-width:550px){#exam-goal-dialog .eg-saved-row{gap:3px;padding:5px}#exam-goal-dialog .eg-switch{gap:8px;padding:5px!important}#exam-goal-dialog .eg-monogram{width:35px;height:35px;font-size:10px}#exam-goal-dialog .eg-state{font-size:11px}#exam-goal-dialog .eg-edit{padding:7px!important}}
